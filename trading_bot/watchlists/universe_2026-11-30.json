@@ -1,0 +1,1476 @@
+{
+  "generated_at": "2026-11-30T20:49:20+00:00",
+  "week_of": "2026-11-30",
+  "horizon_days": 90,
+  "regions": [
+    "US",
+    "EU"
+  ],
+  "universe_size": 138,
+  "qualified_count": 109,
+  "failed_symbols": [],
+  "top_overall": [
+    {
+      "rank": 1,
+      "symbol": "CRDO",
+      "name": "Credo Technology",
+      "region": "US",
+      "exchange": "Nasdaq",
+      "composite_score": 97.81,
+      "upside_score": 100.0,
+      "growth_score": 100.0,
+      "consensus_score": 91.25,
+      "upside_pct": 1.2366396209161192,
+      "revenue_growth": 1.147,
+      "recommendation_key": "strong_buy",
+      "price_change_3m": -0.46819046104087625,
+      "current_price": 120.29,
+      "target_mean_price": 269.04538,
+      "currency": "USD",
+      "data_coverage": 3,
+      "missing_dimensions": []
+    },
+    {
+      "rank": 2,
+      "symbol": "MU",
+      "name": "Micron Technology",
+      "region": "US",
+      "exchange": "Nasdaq",
+      "composite_score": 97.7,
+      "upside_score": 100.0,
+      "growth_score": 100.0,
+      "consensus_score": 90.82,
+      "upside_pct": 1.1577320460826184,
+      "revenue_growth": 3.793,
+      "recommendation_key": "strong_buy",
+      "price_change_3m": -0.2731846325076279,
+      "current_price": 696.575,
+      "target_mean_price": 1503.0222,
+      "currency": "USD",
+      "data_coverage": 3,
+      "missing_dimensions": []
+    },
+    {
+      "rank": 3,
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "region": "US",
+      "exchange": "Nasdaq",
+      "composite_score": 95.83,
+      "upside_score": 100.0,
+      "growth_score": 100.0,
+      "consensus_score": 83.33,
+      "upside_pct": 0.6038286660046341,
+      "revenue_growth": 1.032,
+      "recommendation_key": "buy",
+      "price_change_3m": -0.31506920495907176,
+      "current_price": 151.05,
+      "target_mean_price": 242.25832,
+      "currency": "USD",
+      "data_coverage": 3,
+      "missing_dimensions": []
+    },
+    {
+      "rank": 4,
+      "symbol": "ANET",
+      "name": "Arista Networks",
+      "region": "US",
+      "exchange": "NYSE",
+      "composite_score": 94.12,
+      "upside_score": 100.0,
+      "growth_score": 88.57,
+      "consensus_score": 92.5,
+      "upside_pct": 0.36622597131395285,
+      "revenue_growth": 0.585,
+      "recommendation_key": "strong_buy",
+      "price_change_3m": -0.07011089503568879,
+      "current_price": 181.97,
+      "target_mean_price": 248.61214,
+      "currency": "USD",
+      "data_coverage": 3,
+      "missing_dimensions": []
+    },
+    {
+      "rank": 5,
+      "symbol": "AVGO",
+      "name": "Broadcom",
+      "region": "US",
+      "exchange": "Nasdaq",
+      "composite_score": 93.77,
+      "upside_score": 100.0,
+      "growth_score": 87.19,
+      "consensus_score": 93.0,
+      "upside_pct": 0.5896042858882262,
+      "revenue_growth": 0.855,
+      "recommendation_key": "strong_buy",
+      "price_change_3m": -0.11132138602354469,
+      "current_price": 328.52,
+      "target_mean_price": 522.2168,
+      "currency": "USD",
+      "data_coverage": 3,
+      "missing_dimensions": []
+    },
+    {
+      "rank": 6,
+      "symbol": "RKLB",
+      "name": "Rocket Lab",
+      "region": "US",
+      "exchange": "Nasdaq",
+      "composite_score": 93.38,
+      "upside_score": 100.0,
+      "growth_score": 94.89,
+      "consensus_score": 80.68,
+      "upside_pct": 0.6734544969437346,
+      "revenue_growth": 0.727,
+      "recommendation_key": "buy",
+      "price_change_3m": -0.1556460982544775,
+      "current_price": 53.9711,
+      "target_mean_price": 90.31818,
+      "currency": "USD",
+      "data_coverage": 3,
+      "missing_dimensions": []
+    },
+    {
+      "rank": 7,
+      "symbol": "VRT",
+      "name": "Vertiv Holdings",
+      "region": "US",
+      "exchange": "NYSE",
+      "composite_score": 92.29,
+      "upside_score": 100.0,
+      "growth_score": 85.79,
+      "consensus_score": 89.06,
+      "upside_pct": 0.7493631595847159,
+      "revenue_growth": 0.612,
+      "recommendation_key": "strong_buy",
+      "price_change_3m": -0.2771870773503027,
+      "current_price": 186.86,
+      "target_mean_price": 326.886,
+      "currency": "USD",
+      "data_coverage": 3,
+      "missing_dimensions": []
+    },
+    {
+      "rank": 8,
+      "symbol": "PLTR",
+      "name": "Palantir Technologies",
+      "region": "US",
+      "exchange": "NYSE",
+      "composite_score": 92.23,
+      "upside_score": 100.0,
+      "growth_score": 91.46,
+      "consensus_score": 80.88,
+      "upside_pct": 0.30883781552252887,
+      "revenue_growth": 0.959,
+      "recommendation_key": "buy",
+      "price_change_3m": -0.09024577145383395,
+      "current_price": 169.56,
+      "target_mean_price": 221.92654,
+      "currency": "USD",
+      "data_coverage": 3,
+      "missing_dimensions": []
+    },
+    {
+      "rank": 9,
+      "symbol": "ASML.AS",
+      "name": "ASML Holding",
+      "region": "EU",
+      "exchange": "Euronext Amsterdam",
+      "composite_score": 91.69,
+      "upside_score": 100.0,
+      "growth_score": 82.78,
+      "consensus_score": 90.85,
+      "upside_pct": 0.6990527004909985,
+      "revenue_growth": 0.552,
+      "recommendation_key": "strong_buy",
+      "price_change_3m": -0.15716027698988078,
+      "current_price": 1222.0,
+      "target_mean_price": 2076.2424,
+      "currency": "EUR",
+      "data_coverage": 3,
+      "missing_dimensions": []
+    },
+    {
+      "rank": 10,
+      "symbol": "LRCX",
+      "name": "Lam Research",
+      "region": "US",
+      "exchange": "Nasdaq",
+      "composite_score": 90.62,
+      "upside_score": 100.0,
+      "growth_score": 80.03,
+      "consensus_score": 90.44,
+      "upside_pct": 0.8335197883813203,
+      "revenue_growth": 0.544,
+      "recommendation_key": "strong_buy",
+      "price_change_3m": -0.34727903460826814,
+      "current_price": 196.58,
+      "target_mean_price": 360.43332,
+      "currency": "USD",
+      "data_coverage": 3,
+      "missing_dimensions": []
+    }
+  ],
+  "by_upside": [
+    {
+      "rank": 1,
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "region": "US",
+      "exchange": "Nasdaq",
+      "composite_score": 95.83,
+      "upside_score": 100.0,
+      "growth_score": 100.0,
+      "consensus_score": 83.33,
+      "upside_pct": 0.6038286660046341,
+      "revenue_growth": 1.032,
+      "recommendation_key": "buy",
+      "price_change_3m": -0.31506920495907176,
+      "current_price": 151.05,
+      "target_mean_price": 242.25832,
+      "currency": "USD",
+      "data_coverage": 3,
+      "missing_dimensions": []
+    },
+    {
+      "rank": 2,
+      "symbol": "MSFT",
+      "name": "Microsoft",
+      "region": "US",
+      "exchange": "Nasdaq",
+      "composite_score": 80.75,
+      "upside_score": 100.0,
+      "growth_score": 51.16,
+      "consensus_score": 91.38,
+      "upside_pct": 0.30492379799803104,
+      "revenue_growth": 0.188,
+      "recommendation_key": "strong_buy",
+      "price_change_3m": -0.0371153824130559,
+      "current_price": 487.52,
+      "target_mean_price": 636.17645,
+      "currency": "USD",
+      "data_coverage": 3,
+      "missing_dimensions": []
+    },
+    {
+      "rank": 3,
+      "symbol": "GOOGL",
+      "name": "Alphabet",
+      "region": "US",
+      "exchange": "Nasdaq",
+      "composite_score": 76.62,
+      "upside_score": 100.0,
+      "growth_score": 40.17,
+      "consensus_score": 90.25,
+      "upside_pct": 0.3467617827868852,
+      "revenue_growth": 0.247,
+      "recommendation_key": "strong_buy",
+      "price_change_3m": -0.13667839561265072,
+      "current_price": 292.8,
+      "target_mean_price": 394.33185,
+      "currency": "USD",
+      "data_coverage": 3,
+      "missing_dimensions": []
+    },
+    {
+      "rank": 4,
+      "symbol": "META",
+      "name": "Meta Platforms",
+      "region": "US",
+      "exchange": "Nasdaq",
+      "composite_score": 85.14,
+      "upside_score": 100.0,
+      "growth_score": 65.03,
+      "consensus_score": 89.52,
+      "upside_pct": 0.32841223549385545,
+      "revenue_growth": 0.261,
+      "recommendation_key": "strong_buy",
+      "price_change_3m": 0.10904452420877919,
+      "current_price": 634.2433,
+      "target_mean_price": 842.53656,
+      "currency": "USD",
+      "data_coverage": 3,
+      "missing_dimensions": []
+    },
+    {
+      "rank": 5,
+      "symbol": "AVGO",
+      "name": "Broadcom",
+      "region": "US",
+      "exchange": "Nasdaq",
+      "composite_score": 93.77,
+      "upside_score": 100.0,
+      "growth_score": 87.19,
+      "consensus_score": 93.0,
+      "upside_pct": 0.5896042858882262,
+      "revenue_growth": 0.855,
+      "recommendation_key": "strong_buy",
+      "price_change_3m": -0.11132138602354469,
+      "current_price": 328.52,
+      "target_mean_price": 522.2168,
+      "currency": "USD",
+      "data_coverage": 3,
+      "missing_dimensions": []
+    },
+    {
+      "rank": 6,
+      "symbol": "ORCL",
+      "name": "Oracle",
+      "region": "US",
+      "exchange": "NYSE",
+      "composite_score": 84.01,
+      "upside_score": 100.0,
+      "growth_score": 63.24,
+      "consensus_score": 87.5,
+      "upside_pct": 1.1372164173229415,
+      "revenue_growth": 0.296,
+      "recommendation_key": "strong_buy",
+      "price_change_3m": -0.2561774158579324,
+      "current_price": 110.5101,
+      "target_mean_price": 236.184,
+      "currency": "USD",
+      "data_coverage": 3,
+      "missing_dimensions": []
+    },
+    {
+      "rank": 7,
+      "symbol": "CRM",
+      "name": "Salesforce",
+      "region": "US",
+      "exchange": "NYSE",
+      "composite_score": 77.22,
+      "upside_score": 100.0,
+      "growth_score": 47.24,
+      "consensus_score": 82.73,
+      "upside_pct": 0.44486967225727025,
+      "revenue_growth": 0.108,
+      "recommendation_key": "buy",
+      "price_change_3m": -0.24162067839867052,
+      "current_price": 194.97,
+      "target_mean_price": 281.70624,
+      "currency": "USD",
+      "data_coverage": 3,
+      "missing_dimensions": []
+    },
+    {
+      "rank": 8,
+      "symbol": "AMD",
+      "name": "Advanced Micro Devices",
+      "region": "US",
+      "exchange": "Nasdaq",
+      "composite_score": 90.01,
+      "upside_score": 100.0,
+      "growth_score": 77.41,
+      "consensus_score": 91.67,
+      "upside_pct": 0.49748682687410306,
+      "revenue_growth": 0.447,
+      "recommendation_key": "strong_buy",
+      "price_change_3m": -0.08228886762553189,
+      "current_price": 431.94,
+      "target_mean_price": 646.82446,
+      "currency": "USD",
+      "data_coverage": 3,
+      "missing_dimensions": []
+    },
+    {
+      "rank": 9,
+      "symbol": "NFLX",
+      "name": "Netflix",
+      "region": "US",
+      "exchange": "Nasdaq",
+      "composite_score": 76.27,
+      "upside_score": 100.0,
+      "growth_score": 48.65,
+      "consensus_score": 76.96,
+      "upside_pct": 0.3704326120431154,
+      "revenue_growth": 0.118,
+      "recommendation_key": "buy",
+      "price_change_3m": -0.2388032403228123,
+      "current_price": 61.695,
+      "target_mean_price": 84.54884,
+      "currency": "USD",
+      "data_coverage": 3,
+      "missing_dimensions": []
+    },
+    {
+      "rank": 10,
+      "symbol": "NOW",
+      "name": "ServiceNow",
+      "region": "US",
+      "exchange": "NYSE",
+      "composite_score": 76.75,
+      "upside_score": 100.0,
+      "growth_score": 41.6,
+      "consensus_score": 88.78,
+      "upside_pct": 0.7008995168021084,
+      "revenue_growth": 0.205,
+      "recommendation_key": "strong_buy",
+      "price_change_3m": -0.3846881939415836,
+      "current_price": 91.06,
+      "target_mean_price": 154.88391,
+      "currency": "USD",
+      "data_coverage": 3,
+      "missing_dimensions": []
+    }
+  ],
+  "by_growth": [
+    {
+      "rank": 1,
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "region": "US",
+      "exchange": "Nasdaq",
+      "composite_score": 95.83,
+      "upside_score": 100.0,
+      "growth_score": 100.0,
+      "consensus_score": 83.33,
+      "upside_pct": 0.6038286660046341,
+      "revenue_growth": 1.032,
+      "recommendation_key": "buy",
+      "price_change_3m": -0.31506920495907176,
+      "current_price": 151.05,
+      "target_mean_price": 242.25832,
+      "currency": "USD",
+      "data_coverage": 3,
+      "missing_dimensions": []
+    },
+    {
+      "rank": 2,
+      "symbol": "MU",
+      "name": "Micron Technology",
+      "region": "US",
+      "exchange": "Nasdaq",
+      "composite_score": 97.7,
+      "upside_score": 100.0,
+      "growth_score": 100.0,
+      "consensus_score": 90.82,
+      "upside_pct": 1.1577320460826184,
+      "revenue_growth": 3.793,
+      "recommendation_key": "strong_buy",
+      "price_change_3m": -0.2731846325076279,
+      "current_price": 696.575,
+      "target_mean_price": 1503.0222,
+      "currency": "USD",
+      "data_coverage": 3,
+      "missing_dimensions": []
+    },
+    {
+      "rank": 3,
+      "symbol": "SMCI",
+      "name": "Super Micro Computer",
+      "region": "US",
+      "exchange": "Nasdaq",
+      "composite_score": 87.85,
+      "upside_score": 100.0,
+      "growth_score": 100.0,
+      "consensus_score": 51.39,
+      "upside_pct": 0.8369496524120499,
+      "revenue_growth": 2.975,
+      "recommendation_key": "hold",
+      "price_change_3m": -0.36333150784509705,
+      "current_price": 23.735,
+      "target_mean_price": 43.6,
+      "currency": "USD",
+      "data_coverage": 3,
+      "missing_dimensions": []
+    },
+    {
+      "rank": 4,
+      "symbol": "CRDO",
+      "name": "Credo Technology",
+      "region": "US",
+      "exchange": "Nasdaq",
+      "composite_score": 97.81,
+      "upside_score": 100.0,
+      "growth_score": 100.0,
+      "consensus_score": 91.25,
+      "upside_pct": 1.2366396209161192,
+      "revenue_growth": 1.147,
+      "recommendation_key": "strong_buy",
+      "price_change_3m": -0.46819046104087625,
+      "current_price": 120.29,
+      "target_mean_price": 269.04538,
+      "currency": "USD",
+      "data_coverage": 3,
+      "missing_dimensions": []
+    },
+    {
+      "rank": 5,
+      "symbol": "ASTS",
+      "name": "AST SpaceMobile",
+      "region": "US",
+      "exchange": "Nasdaq",
+      "composite_score": 90.39,
+      "upside_score": 100.0,
+      "growth_score": 100.0,
+      "consensus_score": 61.54,
+      "upside_pct": 0.9388346100278551,
+      "revenue_growth": 1.871,
+      "recommendation_key": "hold",
+      "price_change_3m": -0.514043992303477,
+      "current_price": 28.72,
+      "target_mean_price": 55.68333,
+      "currency": "USD",
+      "data_coverage": 3,
+      "missing_dimensions": []
+    },
+    {
+      "rank": 6,
+      "symbol": "ARGX.BR",
+      "name": "argenx",
+      "region": "EU",
+      "exchange": "Euronext Brussels",
+      "composite_score": 82.23,
+      "upside_score": 62.86,
+      "growth_score": 100.0,
+      "consensus_score": 88.33,
+      "upside_pct": 0.15144540998217448,
+      "revenue_growth": 0.521,
+      "recommendation_key": "strong_buy",
+      "price_change_3m": 0.025125628841273118,
+      "current_price": 897.6,
+      "target_mean_price": 1033.5374,
+      "currency": "EUR",
+      "data_coverage": 3,
+      "missing_dimensions": []
+    },
+    {
+      "rank": 7,
+      "symbol": "RKLB",
+      "name": "Rocket Lab",
+      "region": "US",
+      "exchange": "Nasdaq",
+      "composite_score": 93.38,
+      "upside_score": 100.0,
+      "growth_score": 94.89,
+      "consensus_score": 80.68,
+      "upside_pct": 0.6734544969437346,
+      "revenue_growth": 0.727,
+      "recommendation_key": "buy",
+      "price_change_3m": -0.1556460982544775,
+      "current_price": 53.9711,
+      "target_mean_price": 90.31818,
+      "currency": "USD",
+      "data_coverage": 3,
+      "missing_dimensions": []
+    },
+    {
+      "rank": 8,
+      "symbol": "PLTR",
+      "name": "Palantir Technologies",
+      "region": "US",
+      "exchange": "NYSE",
+      "composite_score": 92.23,
+      "upside_score": 100.0,
+      "growth_score": 91.46,
+      "consensus_score": 80.88,
+      "upside_pct": 0.30883781552252887,
+      "revenue_growth": 0.959,
+      "recommendation_key": "buy",
+      "price_change_3m": -0.09024577145383395,
+      "current_price": 169.56,
+      "target_mean_price": 221.92654,
+      "currency": "USD",
+      "data_coverage": 3,
+      "missing_dimensions": []
+    },
+    {
+      "rank": 9,
+      "symbol": "ANET",
+      "name": "Arista Networks",
+      "region": "US",
+      "exchange": "NYSE",
+      "composite_score": 94.12,
+      "upside_score": 100.0,
+      "growth_score": 88.57,
+      "consensus_score": 92.5,
+      "upside_pct": 0.36622597131395285,
+      "revenue_growth": 0.585,
+      "recommendation_key": "strong_buy",
+      "price_change_3m": -0.07011089503568879,
+      "current_price": 181.97,
+      "target_mean_price": 248.61214,
+      "currency": "USD",
+      "data_coverage": 3,
+      "missing_dimensions": []
+    },
+    {
+      "rank": 10,
+      "symbol": "APP",
+      "name": "AppLovin",
+      "region": "US",
+      "exchange": "Nasdaq",
+      "composite_score": 75.85,
+      "upside_score": 59.15,
+      "growth_score": 87.42,
+      "consensus_score": 86.36,
+      "upside_pct": 0.1365850821619481,
+      "revenue_growth": 0.555,
+      "recommendation_key": "buy",
+      "price_change_3m": 0.2951835895502084,
+      "current_price": 404.08,
+      "target_mean_price": 459.2713,
+      "currency": "USD",
+      "data_coverage": 3,
+      "missing_dimensions": []
+    }
+  ],
+  "by_consensus": [
+    {
+      "rank": 1,
+      "symbol": "AVGO",
+      "name": "Broadcom",
+      "region": "US",
+      "exchange": "Nasdaq",
+      "composite_score": 93.77,
+      "upside_score": 100.0,
+      "growth_score": 87.19,
+      "consensus_score": 93.0,
+      "upside_pct": 0.5896042858882262,
+      "revenue_growth": 0.855,
+      "recommendation_key": "strong_buy",
+      "price_change_3m": -0.11132138602354469,
+      "current_price": 328.52,
+      "target_mean_price": 522.2168,
+      "currency": "USD",
+      "data_coverage": 3,
+      "missing_dimensions": []
+    },
+    {
+      "rank": 2,
+      "symbol": "ANET",
+      "name": "Arista Networks",
+      "region": "US",
+      "exchange": "NYSE",
+      "composite_score": 94.12,
+      "upside_score": 100.0,
+      "growth_score": 88.57,
+      "consensus_score": 92.5,
+      "upside_pct": 0.36622597131395285,
+      "revenue_growth": 0.585,
+      "recommendation_key": "strong_buy",
+      "price_change_3m": -0.07011089503568879,
+      "current_price": 181.97,
+      "target_mean_price": 248.61214,
+      "currency": "USD",
+      "data_coverage": 3,
+      "missing_dimensions": []
+    },
+    {
+      "rank": 3,
+      "symbol": "AMZN",
+      "name": "Amazon",
+      "region": "US",
+      "exchange": "Nasdaq",
+      "composite_score": 69.85,
+      "upside_score": 89.52,
+      "growth_score": 31.58,
+      "consensus_score": 91.94,
+      "upside_pct": 0.2580825767651651,
+      "revenue_growth": 0.121,
+      "recommendation_key": "strong_buy",
+      "price_change_3m": -0.0015012670722284183,
+      "current_price": 259.395,
+      "target_mean_price": 326.34033,
+      "currency": "USD",
+      "data_coverage": 3,
+      "missing_dimensions": []
+    },
+    {
+      "rank": 4,
+      "symbol": "AMD",
+      "name": "Advanced Micro Devices",
+      "region": "US",
+      "exchange": "Nasdaq",
+      "composite_score": 90.01,
+      "upside_score": 100.0,
+      "growth_score": 77.41,
+      "consensus_score": 91.67,
+      "upside_pct": 0.49748682687410306,
+      "revenue_growth": 0.447,
+      "recommendation_key": "strong_buy",
+      "price_change_3m": -0.08228886762553189,
+      "current_price": 431.94,
+      "target_mean_price": 646.82446,
+      "currency": "USD",
+      "data_coverage": 3,
+      "missing_dimensions": []
+    },
+    {
+      "rank": 5,
+      "symbol": "MSFT",
+      "name": "Microsoft",
+      "region": "US",
+      "exchange": "Nasdaq",
+      "composite_score": 80.75,
+      "upside_score": 100.0,
+      "growth_score": 51.16,
+      "consensus_score": 91.38,
+      "upside_pct": 0.30492379799803104,
+      "revenue_growth": 0.188,
+      "recommendation_key": "strong_buy",
+      "price_change_3m": -0.0371153824130559,
+      "current_price": 487.52,
+      "target_mean_price": 636.17645,
+      "currency": "USD",
+      "data_coverage": 3,
+      "missing_dimensions": []
+    },
+    {
+      "rank": 6,
+      "symbol": "CRDO",
+      "name": "Credo Technology",
+      "region": "US",
+      "exchange": "Nasdaq",
+      "composite_score": 97.81,
+      "upside_score": 100.0,
+      "growth_score": 100.0,
+      "consensus_score": 91.25,
+      "upside_pct": 1.2366396209161192,
+      "revenue_growth": 1.147,
+      "recommendation_key": "strong_buy",
+      "price_change_3m": -0.46819046104087625,
+      "current_price": 120.29,
+      "target_mean_price": 269.04538,
+      "currency": "USD",
+      "data_coverage": 3,
+      "missing_dimensions": []
+    },
+    {
+      "rank": 7,
+      "symbol": "IFX.DE",
+      "name": "Infineon Technologies",
+      "region": "EU",
+      "exchange": "Xetra",
+      "composite_score": 80.23,
+      "upside_score": 100.0,
+      "growth_score": 49.93,
+      "consensus_score": 91.0,
+      "upside_pct": 0.804592525889239,
+      "revenue_growth": 0.193,
+      "recommendation_key": "strong_buy",
+      "price_change_3m": -0.21087231397268902,
+      "current_price": 44.42,
+      "target_mean_price": 80.16,
+      "currency": "EUR",
+      "data_coverage": 3,
+      "missing_dimensions": []
+    },
+    {
+      "rank": 8,
+      "symbol": "ASML.AS",
+      "name": "ASML Holding",
+      "region": "EU",
+      "exchange": "Euronext Amsterdam",
+      "composite_score": 91.69,
+      "upside_score": 100.0,
+      "growth_score": 82.78,
+      "consensus_score": 90.85,
+      "upside_pct": 0.6990527004909985,
+      "revenue_growth": 0.552,
+      "recommendation_key": "strong_buy",
+      "price_change_3m": -0.15716027698988078,
+      "current_price": 1222.0,
+      "target_mean_price": 2076.2424,
+      "currency": "EUR",
+      "data_coverage": 3,
+      "missing_dimensions": []
+    },
+    {
+      "rank": 9,
+      "symbol": "MU",
+      "name": "Micron Technology",
+      "region": "US",
+      "exchange": "Nasdaq",
+      "composite_score": 97.7,
+      "upside_score": 100.0,
+      "growth_score": 100.0,
+      "consensus_score": 90.82,
+      "upside_pct": 1.1577320460826184,
+      "revenue_growth": 3.793,
+      "recommendation_key": "strong_buy",
+      "price_change_3m": -0.2731846325076279,
+      "current_price": 696.575,
+      "target_mean_price": 1503.0222,
+      "currency": "USD",
+      "data_coverage": 3,
+      "missing_dimensions": []
+    },
+    {
+      "rank": 10,
+      "symbol": "DSV.CO",
+      "name": "DSV",
+      "region": "EU",
+      "exchange": "Nasdaq Copenhagen",
+      "composite_score": 73.73,
+      "upside_score": 90.58,
+      "growth_score": 42.5,
+      "consensus_score": 90.48,
+      "upside_pct": 0.2623015277777776,
+      "revenue_growth": 0.121,
+      "recommendation_key": "strong_buy",
+      "price_change_3m": 0.06077348066298338,
+      "current_price": 1440.0,
+      "target_mean_price": 1817.7142,
+      "currency": "DKK",
+      "data_coverage": 3,
+      "missing_dimensions": []
+    }
+  ],
+  "all_ranked": [
+    {
+      "rank": 1,
+      "symbol": "CRDO",
+      "composite_score": 97.81,
+      "data_coverage": 3
+    },
+    {
+      "rank": 2,
+      "symbol": "MU",
+      "composite_score": 97.7,
+      "data_coverage": 3
+    },
+    {
+      "rank": 3,
+      "symbol": "NVDA",
+      "composite_score": 95.83,
+      "data_coverage": 3
+    },
+    {
+      "rank": 4,
+      "symbol": "ANET",
+      "composite_score": 94.12,
+      "data_coverage": 3
+    },
+    {
+      "rank": 5,
+      "symbol": "AVGO",
+      "composite_score": 93.77,
+      "data_coverage": 3
+    },
+    {
+      "rank": 6,
+      "symbol": "RKLB",
+      "composite_score": 93.38,
+      "data_coverage": 3
+    },
+    {
+      "rank": 7,
+      "symbol": "VRT",
+      "composite_score": 92.29,
+      "data_coverage": 3
+    },
+    {
+      "rank": 8,
+      "symbol": "PLTR",
+      "composite_score": 92.23,
+      "data_coverage": 3
+    },
+    {
+      "rank": 9,
+      "symbol": "ASML.AS",
+      "composite_score": 91.69,
+      "data_coverage": 3
+    },
+    {
+      "rank": 10,
+      "symbol": "LRCX",
+      "composite_score": 90.62,
+      "data_coverage": 3
+    },
+    {
+      "rank": 11,
+      "symbol": "AFRM",
+      "composite_score": 90.54,
+      "data_coverage": 3
+    },
+    {
+      "rank": 12,
+      "symbol": "ASTS",
+      "composite_score": 90.39,
+      "data_coverage": 3
+    },
+    {
+      "rank": 13,
+      "symbol": "AMD",
+      "composite_score": 90.01,
+      "data_coverage": 3
+    },
+    {
+      "rank": 14,
+      "symbol": "DDOG",
+      "composite_score": 89.23,
+      "data_coverage": 3
+    },
+    {
+      "rank": 15,
+      "symbol": "DASH",
+      "composite_score": 88.69,
+      "data_coverage": 3
+    },
+    {
+      "rank": 16,
+      "symbol": "MELI",
+      "composite_score": 88.28,
+      "data_coverage": 3
+    },
+    {
+      "rank": 17,
+      "symbol": "AMAT",
+      "composite_score": 88.2,
+      "data_coverage": 3
+    },
+    {
+      "rank": 18,
+      "symbol": "SNOW",
+      "composite_score": 88.04,
+      "data_coverage": 3
+    },
+    {
+      "rank": 19,
+      "symbol": "SMCI",
+      "composite_score": 87.85,
+      "data_coverage": 3
+    },
+    {
+      "rank": 20,
+      "symbol": "RHM.DE",
+      "composite_score": 85.49,
+      "data_coverage": 3
+    },
+    {
+      "rank": 21,
+      "symbol": "SOFI",
+      "composite_score": 85.42,
+      "data_coverage": 3
+    },
+    {
+      "rank": 22,
+      "symbol": "SHOP",
+      "composite_score": 85.41,
+      "data_coverage": 3
+    },
+    {
+      "rank": 23,
+      "symbol": "META",
+      "composite_score": 85.14,
+      "data_coverage": 3
+    },
+    {
+      "rank": 24,
+      "symbol": "PRX.AS",
+      "composite_score": 84.38,
+      "data_coverage": 3
+    },
+    {
+      "rank": 25,
+      "symbol": "IOT",
+      "composite_score": 84.14,
+      "data_coverage": 3
+    },
+    {
+      "rank": 26,
+      "symbol": "ORCL",
+      "composite_score": 84.01,
+      "data_coverage": 3
+    },
+    {
+      "rank": 27,
+      "symbol": "MDB",
+      "composite_score": 83.91,
+      "data_coverage": 3
+    },
+    {
+      "rank": 28,
+      "symbol": "AXON",
+      "composite_score": 83.71,
+      "data_coverage": 3
+    },
+    {
+      "rank": 29,
+      "symbol": "CELH",
+      "composite_score": 83.03,
+      "data_coverage": 3
+    },
+    {
+      "rank": 30,
+      "symbol": "BESI.AS",
+      "composite_score": 82.93,
+      "data_coverage": 3
+    },
+    {
+      "rank": 31,
+      "symbol": "ARGX.BR",
+      "composite_score": 82.23,
+      "data_coverage": 3
+    },
+    {
+      "rank": 32,
+      "symbol": "TEAM",
+      "composite_score": 81.19,
+      "data_coverage": 3
+    },
+    {
+      "rank": 33,
+      "symbol": "MSFT",
+      "composite_score": 80.75,
+      "data_coverage": 3
+    },
+    {
+      "rank": 34,
+      "symbol": "KLAC",
+      "composite_score": 80.62,
+      "data_coverage": 3
+    },
+    {
+      "rank": 35,
+      "symbol": "DKNG",
+      "composite_score": 80.61,
+      "data_coverage": 3
+    },
+    {
+      "rank": 36,
+      "symbol": "IFX.DE",
+      "composite_score": 80.23,
+      "data_coverage": 3
+    },
+    {
+      "rank": 37,
+      "symbol": "HOOD",
+      "composite_score": 77.48,
+      "data_coverage": 3
+    },
+    {
+      "rank": 38,
+      "symbol": "CRM",
+      "composite_score": 77.22,
+      "data_coverage": 3
+    },
+    {
+      "rank": 39,
+      "symbol": "NOW",
+      "composite_score": 76.75,
+      "data_coverage": 3
+    },
+    {
+      "rank": 40,
+      "symbol": "GOOGL",
+      "composite_score": 76.62,
+      "data_coverage": 3
+    },
+    {
+      "rank": 41,
+      "symbol": "ONON",
+      "composite_score": 76.53,
+      "data_coverage": 3
+    },
+    {
+      "rank": 42,
+      "symbol": "CAVA",
+      "composite_score": 76.3,
+      "data_coverage": 3
+    },
+    {
+      "rank": 43,
+      "symbol": "NFLX",
+      "composite_score": 76.27,
+      "data_coverage": 3
+    },
+    {
+      "rank": 44,
+      "symbol": "APP",
+      "composite_score": 75.85,
+      "data_coverage": 3
+    },
+    {
+      "rank": 45,
+      "symbol": "ARM",
+      "composite_score": 75.69,
+      "data_coverage": 3
+    },
+    {
+      "rank": 46,
+      "symbol": "INTU",
+      "composite_score": 75.55,
+      "data_coverage": 3
+    },
+    {
+      "rank": 47,
+      "symbol": "RR.L",
+      "composite_score": 75.38,
+      "data_coverage": 3
+    },
+    {
+      "rank": 48,
+      "symbol": "SU.PA",
+      "composite_score": 74.82,
+      "data_coverage": 3
+    },
+    {
+      "rank": 49,
+      "symbol": "WISE.L",
+      "composite_score": 74.22,
+      "data_coverage": 3
+    },
+    {
+      "rank": 50,
+      "symbol": "DSV.CO",
+      "composite_score": 73.73,
+      "data_coverage": 3
+    },
+    {
+      "rank": 51,
+      "symbol": "ADYEN.AS",
+      "composite_score": 73.53,
+      "data_coverage": 3
+    },
+    {
+      "rank": 52,
+      "symbol": "UCG.MI",
+      "composite_score": 72.57,
+      "data_coverage": 3
+    },
+    {
+      "rank": 53,
+      "symbol": "UBER",
+      "composite_score": 71.94,
+      "data_coverage": 3
+    },
+    {
+      "rank": 54,
+      "symbol": "ISP.MI",
+      "composite_score": 71.8,
+      "data_coverage": 3
+    },
+    {
+      "rank": 55,
+      "symbol": "BC8.DE",
+      "composite_score": 71.71,
+      "data_coverage": 3
+    },
+    {
+      "rank": 56,
+      "symbol": "STMPA.PA",
+      "composite_score": 71.42,
+      "data_coverage": 3
+    },
+    {
+      "rank": 57,
+      "symbol": "BNP.PA",
+      "composite_score": 71.42,
+      "data_coverage": 3
+    },
+    {
+      "rank": 58,
+      "symbol": "DTE.DE",
+      "composite_score": 71.39,
+      "data_coverage": 3
+    },
+    {
+      "rank": 59,
+      "symbol": "SAP.DE",
+      "composite_score": 70.74,
+      "data_coverage": 3
+    },
+    {
+      "rank": 60,
+      "symbol": "AMZN",
+      "composite_score": 69.85,
+      "data_coverage": 3
+    },
+    {
+      "rank": 61,
+      "symbol": "NOKIA.HE",
+      "composite_score": 69.4,
+      "data_coverage": 3
+    },
+    {
+      "rank": 62,
+      "symbol": "EL.PA",
+      "composite_score": 67.91,
+      "data_coverage": 3
+    },
+    {
+      "rank": 63,
+      "symbol": "GTLB",
+      "composite_score": 67.13,
+      "data_coverage": 3
+    },
+    {
+      "rank": 64,
+      "symbol": "ESTC",
+      "composite_score": 67.08,
+      "data_coverage": 3
+    },
+    {
+      "rank": 65,
+      "symbol": "TOST",
+      "composite_score": 65.79,
+      "data_coverage": 3
+    },
+    {
+      "rank": 66,
+      "symbol": "SIE.DE",
+      "composite_score": 65.69,
+      "data_coverage": 3
+    },
+    {
+      "rank": 67,
+      "symbol": "ABI.BR",
+      "composite_score": 65.41,
+      "data_coverage": 3
+    },
+    {
+      "rank": 68,
+      "symbol": "SAN.MC",
+      "composite_score": 65.06,
+      "data_coverage": 3
+    },
+    {
+      "rank": 69,
+      "symbol": "ABNB",
+      "composite_score": 63.99,
+      "data_coverage": 3
+    },
+    {
+      "rank": 70,
+      "symbol": "CAP.PA",
+      "composite_score": 63.86,
+      "data_coverage": 3
+    },
+    {
+      "rank": 71,
+      "symbol": "SHEL.L",
+      "composite_score": 63.43,
+      "data_coverage": 3
+    },
+    {
+      "rank": 72,
+      "symbol": "ATCO-A.ST",
+      "composite_score": 62.94,
+      "data_coverage": 3
+    },
+    {
+      "rank": 73,
+      "symbol": "AZN.L",
+      "composite_score": 61.96,
+      "data_coverage": 3
+    },
+    {
+      "rank": 74,
+      "symbol": "ZAL.DE",
+      "composite_score": 61.1,
+      "data_coverage": 3
+    },
+    {
+      "rank": 75,
+      "symbol": "HSBA.L",
+      "composite_score": 61.06,
+      "data_coverage": 3
+    },
+    {
+      "rank": 76,
+      "symbol": "LLY",
+      "composite_score": 60.69,
+      "data_coverage": 3
+    },
+    {
+      "rank": 77,
+      "symbol": "NET",
+      "composite_score": 60.63,
+      "data_coverage": 3
+    },
+    {
+      "rank": 78,
+      "symbol": "SAF.PA",
+      "composite_score": 60.01,
+      "data_coverage": 3
+    },
+    {
+      "rank": 79,
+      "symbol": "CRWD",
+      "composite_score": 59.55,
+      "data_coverage": 3
+    },
+    {
+      "rank": 80,
+      "symbol": "HUBS",
+      "composite_score": 58.01,
+      "data_coverage": 3
+    },
+    {
+      "rank": 81,
+      "symbol": "UBSG.SW",
+      "composite_score": 57.42,
+      "data_coverage": 3
+    },
+    {
+      "rank": 82,
+      "symbol": "PANW",
+      "composite_score": 55.2,
+      "data_coverage": 3
+    },
+    {
+      "rank": 83,
+      "symbol": "WDAY",
+      "composite_score": 52.27,
+      "data_coverage": 3
+    },
+    {
+      "rank": 84,
+      "symbol": "V",
+      "composite_score": 52.15,
+      "data_coverage": 3
+    },
+    {
+      "rank": 85,
+      "symbol": "ADBE",
+      "composite_score": 51.87,
+      "data_coverage": 3
+    },
+    {
+      "rank": 86,
+      "symbol": "SAN.PA",
+      "composite_score": 50.68,
+      "data_coverage": 3
+    },
+    {
+      "rank": 87,
+      "symbol": "BBVA.MC",
+      "composite_score": 50.6,
+      "data_coverage": 3
+    },
+    {
+      "rank": 88,
+      "symbol": "RACE.MI",
+      "composite_score": 50.31,
+      "data_coverage": 3
+    },
+    {
+      "rank": 89,
+      "symbol": "ROG.SW",
+      "composite_score": 50.0,
+      "data_coverage": 0
+    },
+    {
+      "rank": 90,
+      "symbol": "DSY.PA",
+      "composite_score": 47.9,
+      "data_coverage": 3
+    },
+    {
+      "rank": 91,
+      "symbol": "S",
+      "composite_score": 46.96,
+      "data_coverage": 3
+    },
+    {
+      "rank": 92,
+      "symbol": "ITX.MC",
+      "composite_score": 46.92,
+      "data_coverage": 3
+    },
+    {
+      "rank": 93,
+      "symbol": "VOLV-B.ST",
+      "composite_score": 46.85,
+      "data_coverage": 3
+    },
+    {
+      "rank": 94,
+      "symbol": "ZS",
+      "composite_score": 46.07,
+      "data_coverage": 3
+    },
+    {
+      "rank": 95,
+      "symbol": "ENEL.MI",
+      "composite_score": 45.2,
+      "data_coverage": 3
+    },
+    {
+      "rank": 96,
+      "symbol": "EQNR.OL",
+      "composite_score": 43.69,
+      "data_coverage": 3
+    },
+    {
+      "rank": 97,
+      "symbol": "NVO",
+      "composite_score": 43.33,
+      "data_coverage": 3
+    },
+    {
+      "rank": 98,
+      "symbol": "DUOL",
+      "composite_score": 42.59,
+      "data_coverage": 3
+    },
+    {
+      "rank": 99,
+      "symbol": "FTNT",
+      "composite_score": 42.27,
+      "data_coverage": 3
+    },
+    {
+      "rank": 100,
+      "symbol": "COST",
+      "composite_score": 41.07,
+      "data_coverage": 3
+    },
+    {
+      "rank": 101,
+      "symbol": "MRK.DE",
+      "composite_score": 40.23,
+      "data_coverage": 3
+    },
+    {
+      "rank": 102,
+      "symbol": "NOVO-B.CO",
+      "composite_score": 39.74,
+      "data_coverage": 3
+    },
+    {
+      "rank": 103,
+      "symbol": "BAS.DE",
+      "composite_score": 38.69,
+      "data_coverage": 3
+    },
+    {
+      "rank": 104,
+      "symbol": "OR.PA",
+      "composite_score": 37.45,
+      "data_coverage": 3
+    },
+    {
+      "rank": 105,
+      "symbol": "AAPL",
+      "composite_score": 37.43,
+      "data_coverage": 3
+    },
+    {
+      "rank": 106,
+      "symbol": "SOON.SW",
+      "composite_score": 35.77,
+      "data_coverage": 3
+    },
+    {
+      "rank": 107,
+      "symbol": "RBLX",
+      "composite_score": 35.15,
+      "data_coverage": 3
+    },
+    {
+      "rank": 108,
+      "symbol": "ALV.DE",
+      "composite_score": 32.85,
+      "data_coverage": 3
+    },
+    {
+      "rank": 109,
+      "symbol": "IBE.MC",
+      "composite_score": 26.05,
+      "data_coverage": 3
+    }
+  ]
+}
